@@ -8,8 +8,8 @@ I made this project to understand how fast GIFT City (IFSC) is growing and why d
 - Two charts: banking assets and the GIFT IFSC ecosystem
 
 ## Dashboard preview
-![Dashboard preview](<img width="1950" height="1080" alt="Dashboard_Preview" src="https://github.com/user-attachments/assets/d16e3a60-2dab-4678-9d92-92b238cc5ded" />
-)
+!<img width="877" height="491" alt="Dashboard_Preview" src="https://github.com/user-attachments/assets/8875b8fb-7a05-4757-baeb-3ff82a0d4969" />
+
 
 ## Main findings
 - Banking assets grew from USD 14 billion (Sep 2020) to USD 106.7 billion (Feb 2026)
