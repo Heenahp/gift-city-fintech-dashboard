@@ -17,7 +17,7 @@ I made this project to understand how fast GIFT City (IFSC) is growing and why d
 - 37 banks work here, and about 54% of them are foreign banks
 
 ## Tools used
-Excel (formulas and charts). Power BI dashboard coming soon.
+Excel (formulas and charts) and Power BI (dashboard). The Power BI file is in this repository.
 
 ## Data source
 All numbers come from news articles and reports (ANI, PTI, EY, India Briefing). Please check the links in the Data sheet.
