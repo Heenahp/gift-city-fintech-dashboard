@@ -7,7 +7,7 @@ I made this project to understand how fast GIFT City (IFSC) is growing and why d
 - Simple calculations: growth multiple, yearly growth rate, and bank mix
 - Two charts: banking assets and the GIFT IFSC ecosystem
 
-## Dashboard preview
+## Dashboard
 !<img width="877" height="491" alt="Dashboard_Preview" src="https://github.com/user-attachments/assets/8875b8fb-7a05-4757-baeb-3ff82a0d4969" />
 
 
